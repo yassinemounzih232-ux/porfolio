@@ -17,7 +17,7 @@
 @font-face{font-family:Inter;font-weight:500;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:JB;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
-:root{color-scheme:dark;--bg:#07050d;--card:#120c22;--card2:#1a1230;--line:rgba(180,140,255,.16);--ink:#f1edff;--mute:#a59dc2;--v:#8b5cf6;--v2:#b48cff;--mint:#9ff0c2;--warn:#ffb547}
+:root{color-scheme:dark;--bg:#07050d;--card:#120c22;--card2:#1a1230;--line:rgba(180,140,255,.16);--ink:#f1edff;--mute:#a59dc2;--v:#8b5cf6;--v2:#b48cff;--mint:#c4b5fd;--warn:#ffb547}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -172,7 +172,7 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
 @keyframes fl{50%{transform:translate(40px,-30px)}}
 .pf-title{display:inline-block;font:700 clamp(13px,1.6vw,16px) SG;letter-spacing:.42em;color:#fff;padding:8px 16px 8px 20px;border:1px solid rgba(180,140,255,.5);border-radius:30px;background:rgba(124,58,237,.18);margin-bottom:18px}
 .hero h1{font-size:clamp(46px,9vw,96px);letter-spacing:-.03em}
-.hero h1 em{font-style:normal;background:linear-gradient(100deg,#fff,var(--v2) 55%,var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 em{font-style:normal;background:linear-gradient(100deg,#fff,var(--v2) 45%,var(--v));-webkit-background-clip:text;background-clip:text;color:transparent}
 .role{font:500 clamp(18px,2.4vw,24px) SG;color:#dcd2ff;margin:16px 0 0}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:44px;max-width:760px}
@@ -183,7 +183,7 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
 </style>
 <header class="hero" id="top">
  <div class="glow" style="width:520px;height:520px;background:#6d28d9;opacity:.45;left:-180px;top:-140px"></div>
- <div class="glow" style="width:380px;height:380px;background:#0f766e;opacity:.22;right:-120px;bottom:-60px;animation-delay:-7s"></div>
+ <div class="glow" style="width:380px;height:380px;background:#6d28d9;opacity:.22;right:-120px;bottom:-60px;animation-delay:-7s"></div>
  <div class="wrap rv" style="position:relative">
   <div class="pf-title">PORTFOLIO</div>
   <div class="k">BTS SIO SLAM · Lycée Jean Vilar, Plaisir</div>
@@ -897,7 +897,7 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
 .lg-grid div{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--v);border-radius:12px;padding:10px 12px}
 .lg-grid b{display:block;font:700 17px SG}.lg-grid small{color:var(--mute);font-size:12.5px;line-height:1.35;display:block}
 @media(max-width:900px){.lg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.about{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin:20px 0 6px;padding:20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,rgba(124,58,237,.18),rgba(15,118,110,.08))}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin:20px 0 6px;padding:20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,rgba(124,58,237,.18),rgba(109,40,217,.08))}
 .about h3{margin:0 0 4px;font:700 22px SG}.about p{margin:0;color:#dcd2ff;font-size:16px}
 .about ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .about li{display:flex;gap:10px;align-items:center;font-size:15px}.about li i{font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:rgba(124,58,237,.35);flex:none}
@@ -980,11 +980,20 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
 @keyframes fd{from{opacity:0;transform:translateY(8px)}}
 @media(max-width:700px){.ev{grid-template-columns:minmax(0,1fr)}.feat{grid-template-columns:repeat(3,minmax(0,1fr))}.vx-code{font-size:12.5px}}
 </style>
+<style>
+.stp{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:44px 0 12px;padding-top:30px;border-top:1px solid var(--line)}
+.stp span{font:700 12px SG;letter-spacing:.2em;background:var(--v);padding:6px 12px;border-radius:20px}.stp h3{margin:0;font:700 26px SG}.stp p{margin:0;color:var(--mute);flex-basis:100%}
+#mcd .stp{border-top:0;margin-top:30px;padding-top:0}
+.stpnav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}.stpnav a{border:1px solid var(--line);background:var(--card);border-radius:30px;padding:8px 14px;font:600 14px Inter;color:var(--ink)}.stpnav a:hover{border-color:var(--v2)}
+.feat div small{display:block;font:400 12px Inter;color:var(--mute);margin-top:3px}
+@media(max-width:700px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))!important}.stp h3{font-size:21px}}
+</style>
 <section id="evup" style="background:linear-gradient(180deg,transparent,rgba(109,40,217,.08),transparent)"><div class="wrap">
  <div class="kk rv">Projet du stage</div>
  <div class="ev rv"><div class="evlogo"><b>Ev<i>Up</i></b></div>
   <div><h2>EvUp</h2><p class="role" style="margin-top:8px">Les événements autour de toi, sur une carte.</p>
    <div class="cta" style="margin-top:16px"><a class="btn p" href="https://evup-app.vercel.app/">Ouvrir l'appli ↗</a><a class="btn" href="https://github.com/yassinemounzih232-ux/EvUp-App-">Code source ↗</a></div></div></div>
+<div class="stpnav rv"><a href="#mcd">1 · MCD</a><a href="#evl">2 · Langages</a><a href="#evf">3 · Fonctions</a><a href="#evb">4 · Base de données</a><a href="#evc">5 · Code</a></div>
 <style>
 .mcd{background:#fbfaff;border-radius:16px;padding:8px;cursor:zoom-in}
 .mcdg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
@@ -994,13 +1003,12 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
 </style>
 <style>.step1{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:26px 0 6px}.step1 span{font:700 12px SG;letter-spacing:.2em;background:var(--v);padding:6px 12px;border-radius:20px}.step1 h3{margin:0;font:700 24px SG}.step1 p{margin:0;color:var(--mute);flex-basis:100%}</style>
 <div id="mcd">
- <div class="step1 rv"><span>ÉTAPE 1</span><h3>Le MCD : fait avant de coder</h3><p>J'ai dessiné la base avant d'écrire la moindre ligne de code.</p></div>
- <div class="chips rv"><span>6 entités</span><span>10 associations</span><span>Fait avant de coder</span></div>
- <div class="mcd rv" style="margin-top:20px"><img src="img/mcd-evup.png" alt="MCD d'EvUp" width="2550" height="1620" class="ph" style="margin:0;border:0"></div>
+ <div class="stp rv"><span>ÉTAPE 1</span><h3>Le MCD : fait avant de coder</h3><p>J'ai dessiné la base avant d'écrire la moindre ligne de code.</p></div>
+  <div class="mcd rv" style="margin-top:20px"><img src="img/mcd-evup.png" alt="MCD d'EvUp" width="2550" height="1620" class="ph" style="margin:0;border:0"></div>
  <div class="mcdg rv"><div><b>1,1</b><span>créer → creator_id</span></div><div><b>0,n / 0,n</b><span>participer → event_participants</span></div><div><b>Réflexive</b><span>être_ami → friends</span></div><div><b>0,1</b><span>message → receiver_id</span></div></div>
 </div>
+<div class="stp rv" id="evl"><span>ÉTAPE 2</span><h3>Les langages</h3><p>Ce que j'ai utilisé pour coder EvUp.</p></div>
  <div class="lang rv">
-  <h3>Étape 2 · Codé avec</h3>
   <div class="lg-grid">
    <div><b>JavaScript</b><small>toute l'appli · React 19 (JSX)</small></div>
    <div><b>CSS</b><small>le design violet et noir</small></div>
@@ -1010,9 +1018,10 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
   </div>
   <div class="chips"><span>React 19</span><span>Vite</span><span>MapLibre</span><span>Three.js</span><span>Supabase</span><span>Vercel</span><span>GitHub</span><span>Capacitor (appli mobile)</span></div>
  </div>
- <div class="feat rv"><div><i>◎</i>Carte</div><div><i>⌖</i>GPS</div><div><i>＋</i>Événements</div><div><i>☺</i>Profil</div><div><i>⚿</i>Connexion</div><div><i>⛨</i>RLS</div></div>
- <div class="card rv" style="margin:22px 0">
-  <h3>EvUp ↔ la base de données</h3>
+<div class="stp rv" id="evf"><span>ÉTAPE 3</span><h3>Ce que fait l'appli</h3><p>Les 6 grandes parties, expliquées en code plus bas.</p></div>
+ <div class="feat rv"><div><i>◎</i>Carte<small>les événements autour de moi</small></div><div><i>⌖</i>GPS<small>ma position en direct</small></div><div><i>＋</i>Événements<small>créer et rejoindre</small></div><div><i>☺</i>Profil<small>points, amis, badges</small></div><div><i>⚿</i>Connexion<small>compte sécurisé</small></div><div><i>⛨</i>RLS<small>le serveur protège les données</small></div></div>
+ <div class="stp rv" id="evb"><span>ÉTAPE 4</span><h3>La connexion à la base de données</h3><p>Du code sur GitHub jusqu'aux données dans Supabase.</p></div>
+ <div class="card rv" style="margin:14px 0 22px">
   <picture><source media="(max-width:700px)" srcset="img/flux-evup-m.jpg"><img class="ph" src="img/flux-evup.png" alt="GitHub, puis Vercel, puis supabase.js, puis Supabase" width="2000" height="623" loading="lazy"></picture>
   <div class="grid" style="--c:2;margin-top:16px;align-items:start">
    <figure class="res" style="margin:0"><figcaption>Le fichier de connexion sur notre GitHub</figcaption><img class="ph" src="img/github-supabase.jpg" alt="src/lib/supabase.js sur GitHub" width="678" height="453" loading="lazy"></figure>
@@ -1042,6 +1051,7 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
   </div>
   <div class="steps" style="margin-top:14px"><span><b>.env.local</b>l'adresse et la clé publique, jamais sur GitHub</span><span><b>createClient</b>ouvre la connexion à Supabase</span><span><b>supabase.from(...)</b>lit ou écrit une table</span><span><b>RLS</b>Supabase vérifie les droits</span></div>
  </div>
+<div class="stp rv" id="evc"><span>ÉTAPE 5</span><h3>Le code, page par page</h3><p>Clique sur un onglet : à gauche la page de l'appli, à droite le vrai code commenté.</p></div>
  <div class="rv"><div class="tbs" role="tablist"><button role="tab" class="tb on" data-t="ev" data-i="0">Interface</button><button role="tab" class="tb" data-t="ev" data-i="1">Connexion</button><button role="tab" class="tb" data-t="ev" data-i="2">Carte</button><button role="tab" class="tb" data-t="ev" data-i="3">Créer un événement</button><button role="tab" class="tb" data-t="ev" data-i="4">Participer</button><button role="tab" class="tb" data-t="ev" data-i="5">Temps réel</button><button role="tab" class="tb" data-t="ev" data-i="6">GPS</button><button role="tab" class="tb" data-t="ev" data-i="7">Table SQL</button><button role="tab" class="tb" data-t="ev" data-i="8">Sécurité RLS</button></div><div class="pns"><div class="pn on" data-t="ev"><div class="ph-head"><b>Interface</b><span>La carte d'un événement : un composant React réutilisé partout</span></div><div class="duo"><figure class="shot"><img class="ph" src="img/app-eventcard.jpg" alt="La carte d'un événement : un composant React réutilisé partout" width="860" height="600" loading="lazy"></figure><div class="codes"><div class="vx-w"><div class="vx-t"><span class="vx-d" style="background:#ff5f57"></span><span class="vx-d" style="background:#febc2e"></span><span class="vx-d" style="background:#28c840"></span><span class="vx-tt">EventCard.jsx — EvUp-App-</span></div>
 <div class="vx-bc"><span class="vx-ic" style="background:#61dafb"></span>src › components › EventCard.jsx</div>
 <div class="vx-code"><div class="vx-r vx-note"><span class="vx-n">+</span><span class="vx-c">// Icônes et catégories partagées dans toute l&#x27;appli</span></div>
@@ -1348,7 +1358,7 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
 .vc small{color:var(--v2);font-size:12.5px;font-weight:600}
 .vc h3{margin:4px 0 6px}
 .vc p{margin:0;color:#d9d1f3;font-size:15px}
-.evu{display:inline-block;margin-top:12px;font-size:13.5px;color:var(--mint);background:rgba(159,240,194,.1);border:1px solid rgba(159,240,194,.3);border-radius:10px;padding:6px 10px}
+.evu{display:inline-block;margin-top:12px;font-size:13.5px;color:var(--v2);background:rgba(180,140,255,.1);border:1px solid rgba(180,140,255,.3);border-radius:10px;padding:6px 10px}
 @media(max-width:700px){.vcs{grid-template-columns:minmax(0,1fr)}}
 .arts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
 .art{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;transition:.25s}
