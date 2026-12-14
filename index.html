@@ -164,7 +164,7 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
 @media(max-width:700px){.lg span{display:none}}
 </style>
 <nav><div class="wrap"><a class="lg" href="#top"><b>YM</b><span>Portfolio · Yassine Mounzih</span></a>
-<div class="nl" id="nl"><a href="#parcours">Parcours</a><a href="#cours">Cours</a><a href="#stage">Stage</a><a href="#cyber">Cyber</a><a href="#evup">EvUp</a><a href="#evy">Evy</a><a href="#mcd">MCD</a><a href="#veille">Veille</a><a href="#synthese">Synthèse</a><a href="#contact">Contact</a></div></div></nav>
+<div class="nl" id="nl"><a href="#parcours">Parcours</a><a href="#cours">Cours</a><a href="#stage">Stage</a><a href="#cyber">Cyber</a><a href="#evup">EvUp</a><a href="#evy">Evy</a><a href="#veille">Veille</a><a href="#synthese">Synthèse</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
 .hero{min-height:92vh;display:flex;align-items:center;padding-top:80px;position:relative;overflow:hidden}
@@ -985,8 +985,22 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
  <div class="ev rv"><div class="evlogo"><b>Ev<i>Up</i></b></div>
   <div><h2>EvUp</h2><p class="role" style="margin-top:8px">Les événements autour de toi, sur une carte.</p>
    <div class="cta" style="margin-top:16px"><a class="btn p" href="https://evup-app.vercel.app/">Ouvrir l'appli ↗</a><a class="btn" href="https://github.com/yassinemounzih232-ux/EvUp-App-">Code source ↗</a></div></div></div>
+<style>
+.mcd{background:#fbfaff;border-radius:16px;padding:8px;cursor:zoom-in}
+.mcdg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+.mcdg div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.mcdg b{display:block;font:700 16px SG;color:var(--v2)}.mcdg span{font-size:13px;color:var(--mute)}
+@media(max-width:700px){.mcdg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>.step1{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:26px 0 6px}.step1 span{font:700 12px SG;letter-spacing:.2em;background:var(--v);padding:6px 12px;border-radius:20px}.step1 h3{margin:0;font:700 24px SG}.step1 p{margin:0;color:var(--mute);flex-basis:100%}</style>
+<div id="mcd">
+ <div class="step1 rv"><span>ÉTAPE 1</span><h3>Le MCD : fait avant de coder</h3><p>J'ai dessiné la base avant d'écrire la moindre ligne de code.</p></div>
+ <div class="chips rv"><span>6 entités</span><span>10 associations</span><span>Fait avant de coder</span></div>
+ <div class="mcd rv" style="margin-top:20px"><img src="img/mcd-evup.png" alt="MCD d'EvUp" width="2550" height="1620" class="ph" style="margin:0;border:0"></div>
+ <div class="mcdg rv"><div><b>1,1</b><span>créer → creator_id</span></div><div><b>0,n / 0,n</b><span>participer → event_participants</span></div><div><b>Réflexive</b><span>être_ami → friends</span></div><div><b>0,1</b><span>message → receiver_id</span></div></div>
+</div>
  <div class="lang rv">
-  <h3>Codé avec</h3>
+  <h3>Étape 2 · Codé avec</h3>
   <div class="lg-grid">
    <div><b>JavaScript</b><small>toute l'appli · React 19 (JSX)</small></div>
    <div><b>CSS</b><small>le design violet et noir</small></div>
@@ -1318,19 +1332,7 @@ nav .wrap{display:flex;align-items:center;gap:14px;height:60px}
 <div class="vx-s"><span>⎇ main</span><b>Vrai fichier EvUp · commentaires ajoutés</b><span class="vx-sp"></span><span class="vx-lang">JavaScript</span></div></div></div>
 </div></section>
 
-<style>
-.mcd{background:#fbfaff;border-radius:16px;padding:8px;cursor:zoom-in}
-.mcdg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
-.mcdg div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
-.mcdg b{display:block;font:700 16px SG;color:var(--v2)}.mcdg span{font-size:13px;color:var(--mute)}
-@media(max-width:700px){.mcdg{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<section id="mcd"><div class="wrap">
- <div class="kk rv">Modélisation</div><h2 class="rv">MCD d'EvUp</h2>
- <div class="chips rv"><span>6 entités</span><span>10 associations</span><span>Tiré de la vraie base</span></div>
- <div class="mcd rv" style="margin-top:20px"><img src="img/mcd-evup.png" alt="MCD d'EvUp" width="2550" height="1620" class="ph" style="margin:0;border:0"></div>
- <div class="mcdg rv"><div><b>1,1</b><span>créer → creator_id</span></div><div><b>0,n / 0,n</b><span>participer → event_participants</span></div><div><b>Réflexive</b><span>être_ami → friends</span></div><div><b>0,1</b><span>message → receiver_id</span></div></div>
-</div></section>
+
 
 
 
